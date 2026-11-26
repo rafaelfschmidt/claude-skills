@@ -23,9 +23,20 @@ Princípios:
 
 ## Como instalar
 
-**No Claude (claude.ai ou app):** compacte a pasta `ux-review` em um `.zip` e envie em *Configurações › Skills*. Depois é só pedir, num chat, uma revisão de UX (com capturas de tela da plataforma).
+**No Claude (site claude.ai ou app), o jeito mais simples:**
 
-**No Claude Code:** copie a pasta `ux-review` para `~/.claude/skills/` e peça: "faça uma revisão de UX da minha plataforma".
+1. Baixe o arquivo [ux-review.zip](https://github.com/rafaelfschmidt/claude-skills/raw/main/downloads/ux-review.zip).
+2. No Claude, abra *Configurações › Skills* e envie o arquivo.
+3. Num chat novo, mande capturas de tela da sua plataforma e peça: "faça uma revisão de UX da minha plataforma".
+
+**No Claude Code (para quem programa):** a skill precisa estar na pasta de skills do Claude Code no seu computador. No terminal:
+
+```bash
+git clone https://github.com/rafaelfschmidt/claude-skills.git
+mkdir -p ~/.claude/skills && cp -r claude-skills/ux-review ~/.claude/skills/
+```
+
+Depois, dentro do projeto, peça: "faça uma revisão de UX da minha plataforma". Pelo Claude Code ela consegue abrir as telas sozinha.
 
 ## De onde veio
 
